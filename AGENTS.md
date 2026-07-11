@@ -1,3 +1,7 @@
 # hex-dump
 
-Hexadecimal dump of any file. CLI with ASCII sidebar, color, and offset display.
+CLI tool for hex dump.
+
+## For AI agents
+- Run `python3 scripts/cli.py --help`
+- Use `--json` flag for machine-readable output
