@@ -1,7 +1,7 @@
 # FAQ
 
 ## What is hex-dump?
-A CLI tool for hex dump.
+Hex Dump
 
 ## Dependencies?
 Python stdlib only.
